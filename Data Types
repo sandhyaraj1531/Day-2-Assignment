@@ -1,0 +1,6 @@
+What are Primitive and Non-Primitive Datatypes?
+Premitive Datatypes are the fundamental built-in data types in java. There are eight primitive datatypes.
+Boolean,Byte, short,Int,Long,Float,Double and Char.
+Non-Primitive datatypes are also called reference datatypes and these type of data are not predefined by java and these data are created by programmer.
+I have a number 500 which needs to be stored in a variable. Which datatype you need to choose and why?
+An Integer datatype is used to store Whole number, Since 500 is a Whole number and the same can be store in Int.
